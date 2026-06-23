@@ -39,6 +39,9 @@ locals {
       "mq-cloudwatch.json",
       "rds-cloudwatch.json",
     ]
+    c = [                         
+      "log_dashboards.json",
+    ]    
   }
 }
 
